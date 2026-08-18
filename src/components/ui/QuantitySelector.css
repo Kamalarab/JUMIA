@@ -1,0 +1,56 @@
+.qty-selector {
+  display: inline-flex;
+  align-items: center;
+  border: 2px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: var(--card);
+}
+
+.qty-selector--sm .qty-selector__btn {
+  width: 32px;
+  height: 32px;
+}
+
+.qty-selector--sm .qty-selector__value {
+  width: 36px;
+  font-size: 13px;
+}
+
+.qty-selector--md .qty-selector__btn {
+  width: 40px;
+  height: 40px;
+}
+
+.qty-selector__btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--text);
+  transition: all var(--transition);
+}
+
+.qty-selector__btn:hover:not(:disabled) {
+  background: var(--background);
+  color: var(--primary);
+}
+
+.qty-selector__btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.qty-selector__value {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  font-size: 14px;
+  font-weight: 600;
+  border-left: 2px solid var(--border);
+  border-right: 2px solid var(--border);
+  user-select: none;
+}

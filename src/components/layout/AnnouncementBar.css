@@ -1,0 +1,49 @@
+.announcement-bar {
+  background: var(--secondary);
+  color: white;
+  height: var(--announcement-height);
+  display: flex;
+  align-items: center;
+  font-size: 13px;
+}
+
+.announcement-bar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.announcement-bar__text {
+  text-align: center;
+}
+
+.announcement-bar__text strong {
+  color: var(--primary);
+}
+
+.announcement-bar__close {
+  position: absolute;
+  right: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  cursor: pointer;
+  transition: background var(--transition);
+}
+
+.announcement-bar__close:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+@media (max-width: 768px) {
+  .announcement-bar {
+    font-size: 11px;
+  }
+}
